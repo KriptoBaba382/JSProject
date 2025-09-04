@@ -25,24 +25,15 @@ const rollback = 15;
 const servicePercentPrice = fullPrice - rollback;
 console.log(servicePercentPrice);
 console.log(Math.ceil(servicePercentPrice));
-if (fullPrice > 30000) {
+if ((fullPrice) => 30000) {
   console.log("Даем скидку в 10%");
 }
-if (fullPrice > 15000 && fullPrice < 30000) {
+if ((fullPrice) => 15000 && fullPrice < 30000) {
   console.log("Даем скидку в 5%");
 }
-if (fullPrice < 1500 && fullPrice > 0) {
+if (fullPrice <= 1500 && fullPrice > 0) {
   console.log("Скидка не предусмотрена");
 }
-if (fullPrice < 0) {
+if (fullPrice <= 0) {
   console.log("Что-то пошло не так");
-}
-if ((fullPrice = 0)) {
-  console.log("Что-то пошло не так");
-}
-if ((fullPrice = 15000)) {
-  console.log("Даем скидку в 5%");
-}
-if ((fullPrice = 30000)) {
-  console.log("Даем скидку в 10%");
 }
